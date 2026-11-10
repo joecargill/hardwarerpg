@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Combat Rules
-parent: Playtest v0.2
-nav_order: 2
+parent: Playtest v0.3
+nav_order: 3
 ---
 
 # Combat Rules
@@ -44,9 +44,9 @@ Attacks are resolved through the following steps:
 
 **Burst** attacks gain an Edge, at the cost of **Reload** checks being harder.
 
-**Suppress** attacks consume one Ammo and make an _impaired_ _blast_ attack. Until their next turn, targets are _impaired_ and must make a CTR save to move.
+**Suppress** attacks trigger an immediate **Reload** check, making an _impaired_ _blast_ attack. Until their next turn, targets are _impaired_ and must make a CTR save to move.
 
-**Aimed** attacks are performed by first using an action to designate a target you can see. On your next turn, roll a d12 instead of the normal weapon die when attacking that target.
+**Aimed** attacks are prepared by using an action to designate a target you can see. On your next turn, use the maximum result for your base weapon die when attacking that target. Only single-target ranged attacks can be aimed.
 
 **Impaired** attacks roll a d4 instead of their normal weapon die, and cannot be improved.
 
@@ -98,10 +98,10 @@ Every Ammo takes one inventory slot. Ammo is shareable between weapons in the sa
 After combat, make a **Reload** check:
 
 1. For any firearm used make an AGL save. If you used a _burst_ attack, roll twice and take the worse result.
-2. On a failure, you must reload discarding 1 Ammo of that weapon type from your inventory.
+2. On a failure, you must discard 1 Ammo of that weapon type from your inventory.
 3. On a success, you keep your Ammo.
 
-If you have no Ammo for your current weapon's ammo type you can no longer use that weapon.
+You must have at least 1 Ammo for your current weapon's ammo type to use that weapon.
 
 If a weapon has the _reload_ tag, you must discard 1 Ammo after every attack.
 

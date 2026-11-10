@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Wounds & Strain
-parent: Playtest v0.2
-nav_order: 3
+parent: Playtest v0.3
+nav_order: 4
 ---
 
 # Wounds & Strain

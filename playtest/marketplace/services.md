@@ -67,6 +67,12 @@ nav_order: 3
 | Medical Treatment at Hospital (per night) | 200 |
 | Therapy in Rehab (per night)              | 100 |
 
+## Cyberware
+
+|                   |                                    |
+| ----------------- | ---------------------------------- |
+| Install cyberware | 10% item price (max 1000 total)    |
+| Repair cyberware  | 10% item price (max 1000 per item) |
 
 ## Experimental Surgery
 

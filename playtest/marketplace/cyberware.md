@@ -7,26 +7,26 @@ nav_order: 4
 
 # Cyberware
 
-> All prices are in Creds. Repairs cost 10% listed price.
+> All prices are in Creds. **Repairs** cost 10% listed price.
 
 ### Protection
 
-|                 |                                                                                                                                                       |        |
-| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
-| Kinetic Barrier | (2 Armor vs Ranged) Energy shield that slows high-speed projectiles. Immune to _shred_. **Trigger** (d4) to increase to 3 Armor until your next turn. | 10,000 |
-| Subdermal Armor | (+1 Armor, repairable) Reinforced plating under the skin.                                                                                             | 10,000 |
-| Neural Implant  | (+1 Buffer) Cyberdeck in your head.                                                                                                                   | 8,000  |
-| Self ICE        | (+1 Buffer) Software module providing a firewall against hacks and damping the neural load of activating cyberware.                                   | 5,000  |
+|                 |                                                                                                                                                         |        |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| Kinetic Barrier | (+1 Armor vs Ranged) Energy shield that slows high-speed projectiles. Immune to _shred_. **Trigger** (d4) to increase to +2 Armor until your next turn. | 4,000  |
+| Subdermal Armor | (+1 Armor, repairable) Reinforced plating under the skin.                                                                                               | 12,000 |
+| Neural Implant  | (+1 Buffer) Cyberdeck in your head.                                                                                                                     | 10,000 |
+| Self ICE        | (+1 Buffer) Software module providing a firewall against hacks and damping the neural load of activating cyberware.                                     | 5,000  |
 
 ### Weaponry
 
-|                          |                                                                                                                              |        |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------- | ------ |
-| Projectile Launch System | (d8, _blast_, _destructive_, _reload_) Arm-mounted grenade launcher. _Concealed_ inside arm until used. Uses explosive ammo. | 2,500  |
-| Molly Razors             | (d4+d4 _piercing_) Four centimeter long blades under fingernails. _Concealed_ inside hands until used.                       | 1,500  |
-| Arm Blades               | (d8+d8) Long, piercing arm-mounted blades. _Concealed_ inside arms until used.                                               | 4,000  |
-| Anchor Arms              | (d8 unarmed) Synthetic-muscle arms replacement. Excel at tasks requiring raw strength, e.g. lifting, pulling.                | 8,000  |
-| Monowire                 | (d6 _piercing_) Carbon filament wire with a monomolecular edge. _Concealed_ inside hand until used.                          | 12,500 |
+|                          |                                                                                                                              |       |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------- | ----- |
+| Projectile Launch System | (d8, _blast_, _destructive_, _reload_) Arm-mounted grenade launcher. _Concealed_ inside arm until used. Uses explosive ammo. | 2,500 |
+| Molly Razors             | (d4+d4 _piercing_) Four centimeter long blades under fingernails. _Concealed_ inside hands until used.                       | 1,500 |
+| Arm Blades               | (d8+d8) Long, piercing arm-mounted blades. _Concealed_ inside arms until used.                                               | 4,000 |
+| Anchor Arms              | (d6 unarmed) Synthetic-muscle arms replacement. Excel at tasks requiring raw strength, e.g. lifting, pulling.                | 8,000 |
+| Monowire                 | (d6 _piercing_) Carbon filament wire with a monomolecular edge. _Concealed_ inside hand until used.                          | 8,000 |
 
 ### Enhancements
 
@@ -36,6 +36,7 @@ nav_order: 4
 | Reinforced Tendons   | Biomechanically augmented ligaments capable of absorbing extreme force. Avoid fall damage if landing on your feet. **Trigger** (d4) to launch into the air.                 | 2,000   |
 | Adrenal Booster      | Emergency adrenaline pump. Once per day, recover 1d6 Stamina immediately after taking BOD or CTR damage.                                                                    | 3,500   |
 | Cybereyes            | Vision enhancement with zoom and camera capabilities. **Trigger** (d4) to target-lock, gaining an **Edge** on your next attack.                                             | 1,000   |
+| Rebreather Maw       | Lower jaw and mouth replacement, including voice modulator. Filters toxins out of the air and allows longer term survival in low oxygen environments.                       | 1,000   |
 | Pain Editor          | Override pain signals to the brain. **Trigger** (d4) Ignore negative effects of Wounds and Strain in your inventory for one minute.                                         | 2,500   |
 | Subpocket            | _Concealed_ storage space just under the skin, large enough for a pistol or other non _bulky_ item. Item still occupies inventory slot.                                     | 500     |
 | Omnihand             | Integrated-toolkit hand replacement. Functions as up to three tools of choice. Price is multiplied by the number of tools chosen.                                           | 500     |

@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Gear Tags
-parent: Playtest v0.2
-nav_order: 5
+parent: Playtest v0.3
+nav_order: 6
 ---
 
 # Gear Tags

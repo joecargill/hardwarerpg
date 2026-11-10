@@ -21,7 +21,7 @@ nav_order: 2
 | Cutting torch                                                 | 200 |
 | Electronic Lockpick Kit                                       | 350 |
 | Mechanical Lockpick Kit                                       | 150 |
-| Magnesium Strip (x3, _petty_)                                 | 5   |
+| Magnesium Strips (x3, _petty_)                                | 5   |
 | Paracord                                                      | 40  |
 | Keycard Skimmer                                               | 300 |
 | Ultraglue                                                     | 50  |

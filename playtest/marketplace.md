@@ -2,8 +2,8 @@
 layout: default
 title: Marketplace
 has_children: true
-nav_order: 7
-parent: Playtest v0.2
+nav_order: 8
+parent: Playtest v0.3
 ---
 
 # Marketplace

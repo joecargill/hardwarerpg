@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Threat Index
-parent: Playtest v0.2
-nav_order: 6
+parent: Playtest v0.3
+nav_order: 7
 ---
 
 # Threat Index
